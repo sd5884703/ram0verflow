@@ -17,24 +17,25 @@
 
 <!-- ROFL:BEGIN -->
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ledger-dark.svg?v=1912"><img src="assets/ledger-light.svg?v=1912" width="100%" alt="ROFL ledger, height 1912"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ledger-dark.svg?v=1913"><img src="assets/ledger-light.svg?v=1913" width="100%" alt="ROFL ledger, height 1913"></picture>
 
 | | |
 |---|---|
-| **height** | `1912` |
-| **tip** | `88fda56482847226935ab8c506886ddf35e44491b693010ff5ae09e74d803174` |
+| **height** | `1913` |
+| **tip** | `930dee2743e76b4f648237a77e9d59fd4c57e1cc7f51e6a75652269e9eeb1b2c` |
 | **difficulty** | `1.0`  (bits `0x1e100000`) |
-| **chainwork** | `3,862,535,174,013,960,724,158,737,811,002,957,870,364,423,078,185,307` expected hashes |
-| **supply** | `20961.23046875 ROFL` in `1912` unspent outputs |
+| **chainwork** | `3,862,535,174,013,960,724,158,737,811,002,957,870,364,423,079,233,882` expected hashes |
+| **supply** | `20961.32812500 ROFL` in `1913` unspent outputs |
 | **next reward** | `0.09765625 ROFL` |
-| **next retarget** | in `7` block(s) |
-| **next halving** | in `187` block(s) |
-| **transactions** | `1914` |
+| **next retarget** | in `6` block(s) |
+| **next halving** | in `186` block(s) |
+| **transactions** | `1915` |
 
 ### Recent blocks
 
 | # | hash | miner | message | txs | reward | mined |
 |--:|---|---|---|--:|--:|---|
+| `1913` | `930dee2743e76b4f6482…` | [@ram0verflow](https://github.com/ram0verflow) | `if you could do everything simultaneously, you could do nothing` | `1` | `0.09765625` | 2026-12-08 20:55 UTC |
 | `1912` | `88fda56482847226935a…` | [@ram0verflow](https://github.com/ram0verflow) | `matter cannot occupy the same space` | `1` | `0.09765625` | 2026-12-08 08:38 UTC |
 | `1911` | `a159111e357eb4c4cbb0…` | [@ram0verflow](https://github.com/ram0verflow) | `bitcoin&#x27;s genius lies in making verification both universal and mandatory` | `1` | `0.09765625` | 2026-12-07 23:42 UTC |
 | `1910` | `dba5800a4ffcf43585ca…` | [@ram0verflow](https://github.com/ram0verflow) | `not just solving coincidence of wants` | `1` | `0.09765625` | 2026-12-07 09:58 UTC |
@@ -44,18 +45,17 @@
 | `1906` | `98d48635da21e7f7f363…` | [@ram0verflow](https://github.com/ram0verflow) | `expanding ability to manipulate environment` | `1` | `0.09765625` | 2026-12-06 02:45 UTC |
 | `1905` | `e9cc871d19141cf28735…` | [@ram0verflow](https://github.com/ram0verflow) | `network rules are enforced by all participants` | `1` | `0.09765625` | 2026-12-05 21:35 UTC |
 | `1904` | `ec3fefdec949ec2a3009…` | [@ram0verflow](https://github.com/ram0verflow) | `they cannot be changed by authority` | `1` | `0.09765625` | 2026-12-05 13:42 UTC |
-| `1903` | `bac1f153d3923925293b…` | [@ram0verflow](https://github.com/ram0verflow) | `this isn&#x27;t just a tendency - it&#x27;s a fundamental law of reality itself` | `1` | `0.09765625` | 2026-12-05 04:31 UTC |
 
 ### Miners
 
 | miner | blocks | share |
 |---|--:|--:|
 | [@ksanjeev284](https://github.com/ksanjeev284) | `488` | `25.5%` |
-| [@ram0verflow](https://github.com/ram0verflow) | `471` | `24.6%` |
+| [@ram0verflow](https://github.com/ram0verflow) | `472` | `24.7%` |
 | [@ywltby](https://github.com/ywltby) | `246` | `12.9%` |
 | [@americanvain](https://github.com/americanvain) | `157` | `8.2%` |
 | [@sd5884703](https://github.com/sd5884703) | `138` | `7.2%` |
-| [@uselessfree](https://github.com/uselessfree) | `110` | `5.8%` |
+| [@uselessfree](https://github.com/uselessfree) | `110` | `5.7%` |
 | [@bulanzade](https://github.com/bulanzade) | `96` | `5.0%` |
 | [@ethahae](https://github.com/ethahae) | `55` | `2.9%` |
 | [@eltociear](https://github.com/eltociear) | `50` | `2.6%` |
@@ -70,7 +70,7 @@ _Find your own name here once you have run `python3 wallet.py identity`._
 | holder | address | balance |
 |---|---|--:|
 | [@ksanjeev284](https://github.com/ksanjeev284) | `rofl1qn2wv00sq9a875c7pmqf4hfu2ca2y7fa0le96wk` | `15112.50000000 ROFL` |
-| _unclaimed_ | `rofl1qhkhmy848s09y2jyly8jexk4gd3gnrrclxj2exx` | `2174.51171875 ROFL` |
+| _unclaimed_ | `rofl1qhkhmy848s09y2jyly8jexk4gd3gnrrclxj2exx` | `2174.60937500 ROFL` |
 | _unclaimed_ | `rofl1qrrj2pn86jy9ylnatdwuqfazq0ur5pv7xq9lja3` | `649.21875000 ROFL` |
 | [@eltociear](https://github.com/eltociear) | `rofl1qdsfz9v9r2hc798k26egt33zxj8ysg4cgwgcw2z` | `612.50000000 ROFL` |
 | [@uselessfree](https://github.com/uselessfree) | `rofl1qm3zqhkwlh85xsaktutuculxhcqnd8vwnj6rt3z` | `589.84375000 ROFL` |
@@ -99,7 +99,7 @@ _Find your own name here once you have run `python3 wallet.py identity`._
 |--:|---|---|--:|---|
 | `11` | `rofl1qhkhmy848s0…` | `rofl1q3jwm3gz2s9…` | `100.00000000` | gm @notram0verflow |
 
-<sub>Rendered from `chain/blocks.jsonl` at height 1912. Verify it yourself: <code>python3 verify.py</code></sub>
+<sub>Rendered from `chain/blocks.jsonl` at height 1913. Verify it yourself: <code>python3 verify.py</code></sub>
 
 <!-- ROFL:END -->
 
